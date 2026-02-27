@@ -1,0 +1,205 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2761
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 /* ===================================================\
+   Layer 1: Global Styles and Layout\
+   =================================================== */\
+\
+/* Reset */\
+* \{\
+  margin: 0;\
+  padding: 0;\
+  box-sizing: border-box;\
+\}\
+\
+/* Body */\
+body \{\
+  font-family: Arial, sans-serif;\
+  line-height: 1.6;\
+  color: #333;\
+\}\
+\
+/* Container */\
+.container \{\
+  width: 90%;\
+  max-width: 1200px;\
+  margin: auto;\
+\}\
+\
+/* Header */\
+header \{\
+  background: #f5f5f5;\
+  padding: 20px 0;\
+\}\
+.header-container \{\
+  display: flex;\
+  justify-content: space-between;\
+  align-items: center;\
+\}\
+.nav-links \{\
+  list-style: none;\
+  display: flex;\
+  gap: 20px;\
+\}\
+.nav-links li a \{\
+  text-decoration: none;\
+  color: #333;\
+  font-weight: bold;\
+\}\
+.nav-links li a:hover \{\
+  color: #007BFF;\
+\}\
+\
+/* Footer */\
+footer \{\
+  background: #f5f5f5;\
+  padding: 20px 0;\
+  text-align: center;\
+\}\
+\
+/* Buttons */\
+.button \{\
+  display: inline-block;\
+  padding: 10px 20px;\
+  background: #007BFF;\
+  color: #fff;\
+  text-decoration: none;\
+  border-radius: 5px;\
+\}\
+\
+/* Section spacing */\
+section \{\
+  padding: 60px 0;\
+\}\
+\
+/* ===================================================\
+   Layer 2: Home Page Styles\
+   =================================================== */\
+\
+/* Hero Slider */\
+.hero-slider \{\
+  display: flex;\
+  overflow: hidden;\
+  gap: 20px;\
+\}\
+.slide \{\
+  flex: 0 0 100%;\
+  background: #ddd;\
+  height: 300px;\
+  display: flex;\
+  justify-content: center;\
+  align-items: center;\
+  font-size: 2em;\
+\}\
+\
+/* About Preview */\
+.about-preview \{\
+  display: flex;\
+  align-items: center;\
+  gap: 20px;\
+\}\
+.about-preview img \{\
+  width: 50%;\
+\}\
+\
+/* Services Cards */\
+.services \{\
+  display: flex;\
+  gap: 20px;\
+  flex-wrap: wrap;\
+\}\
+.card \{\
+  background: #eee;\
+  padding: 20px;\
+  flex: 1;\
+  min-width: 200px;\
+  text-align: center;\
+\}\
+\
+/* Gallery Preview */\
+.gallery-preview \{\
+  display: grid;\
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));\
+  gap: 10px;\
+\}\
+.gallery-preview img \{\
+  width: 100%;\
+  display: block;\
+\}\
+\
+/* Call to Action */\
+.cta \{\
+  text-align: center;\
+\}\
+\
+/* ===================================================\
+   Layer 3: About, Gallery, Contact Pages\
+   =================================================== */\
+\
+/* Two-Column Layout (About Page) */\
+.two-column \{\
+  display: flex;\
+  gap: 20px;\
+  align-items: center;\
+  margin-bottom: 40px;\
+\}\
+.two-column.reverse \{\
+  flex-direction: row-reverse;\
+\}\
+.two-column img \{\
+  width: 50%;\
+\}\
+\
+/* Gallery Page Grid */\
+.gallery-grid \{\
+  display: grid;\
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));\
+  gap: 10px;\
+\}\
+.gallery-grid img \{\
+  width: 100%;\
+  display: block;\
+  transition: transform 0.3s;\
+\}\
+.gallery-grid img:hover \{\
+  transform: scale(1.05);\
+\}\
+\
+/* Contact Form */\
+.contact-form form \{\
+  display: flex;\
+  flex-direction: column;\
+  gap: 15px;\
+  max-width: 500px;\
+  margin: auto;\
+\}\
+.contact-form input,\
+.contact-form textarea \{\
+  padding: 10px;\
+  border: 1px solid #ccc;\
+  border-radius: 5px;\
+  width: 100%;\
+\}\
+.contact-form button \{\
+  width: fit-content;\
+  align-self: flex-start;\
+\}\
+\
+/* ===================================================\
+   Responsive Styles\
+   =================================================== */\
+@media (max-width: 768px) \{\
+  .about-preview,\
+  .two-column,\
+  .services \{\
+    flex-direction: column;\
+  \}\
+  .nav-links \{\
+    flex-direction: column;\
+    gap: 10px;\
+  \}\
+\}}
